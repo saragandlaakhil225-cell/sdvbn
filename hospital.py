@@ -1,0 +1,2 @@
+emergency  ward
+general ward
